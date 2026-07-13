@@ -4,4 +4,4 @@ GROUP 21
 3.BBICTR/2026/30097 Bayiringire Seth axcel
 4.BBICTR /2026/69321 Cedrick Ishimwe Mwizerwa
 5. BBICTR/2026/68940 Keza kamwine Shallon
-6.BBICTR/2023/69425 BAZATOHA
+
